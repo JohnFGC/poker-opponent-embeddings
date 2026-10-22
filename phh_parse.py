@@ -177,7 +177,25 @@ def _safe(name: str) -> str:
     return re.sub(r"[^\w.\-]", "_", name)
 
 
-def build_table(items, read_fn, cache_dir, amount_mode="street", verbose=True) -> pd.DataFrame:
+_STR_COLS = ["actor", "other", "match_id", "file", "entity", "other_entity", "priv_hole"]
+
+
+def _compact(df: pd.DataFrame, keep_hole: bool = False) -> pd.DataFrame:
+    """Shrink memory ~5x: drop hole cards, downcast numbers, arrow-backed strings."""
+    if not keep_hole:
+        df = df.drop(columns="priv_hole", errors="ignore")
+    for c in df.columns:
+        if c in _STR_COLS:
+            df[c] = df[c].astype("string[pyarrow]")
+        elif df[c].dtype.kind == "f":
+            df[c] = df[c].astype("float32")
+        elif df[c].dtype.kind == "i":
+            df[c] = pd.to_numeric(df[c], downcast="integer")
+    return df
+
+
+def build_table(items, read_fn, cache_dir, amount_mode="street", verbose=True,
+                keep_hole=False) -> pd.DataFrame:
     """items: iterable of (year, filename, handle); read_fn(handle) -> str.
     Each file is cached as parquet + a small json sidecar (hands, anomalies)."""
     cache = Path(cache_dir)
@@ -190,6 +208,8 @@ def build_table(items, read_fn, cache_dir, amount_mode="street", verbose=True) -
             df, meta = pd.read_parquet(pq), json.loads(js.read_text())
         else:
             df, anom, nh = parse_phhs(read_fn(handle), year, match_key(fn), fn, amount_mode)
+            if len(df):
+                df = _compact(df, keep_hole)
             meta = dict(file=fn, year=year, hands=nh, anomalies=anom, rows=len(df))
             if len(df):
                 df.to_parquet(pq)
