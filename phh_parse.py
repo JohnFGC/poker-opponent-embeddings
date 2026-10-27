@@ -84,6 +84,7 @@ def hand_to_rows(h: dict, amount_mode: str = "street") -> tuple[list[dict], int]
     street, board, bfeat = 0, [], _board_feats([])
     n_raises = n_act_st = n_act_hand = 0
     last = [-1, -1]
+    last_inc = bb_amt            # size of the last raise on this street (min-raise rule)
     hole: dict[int, str] = {}
     rows, anomalies = [], 0
 
@@ -99,6 +100,7 @@ def hand_to_rows(h: dict, amount_mode: str = "street") -> tuple[list[dict], int]
                 board += _cards(t[2])
                 bfeat = _board_feats(board)
                 n_raises = n_act_st = 0
+                last_inc = bb_amt
             continue
         if len(t) < 2 or t[1] not in _KINDS:
             continue                     # showdown/muck tokens etc.
@@ -108,7 +110,11 @@ def hand_to_rows(h: dict, amount_mode: str = "street") -> tuple[list[dict], int]
         to_call = cur - sbet[s]
         pot = sum(pc) + sum(sbet)
         left = max(stacks[s] - pc[s] - sbet[s], 0)
+        oleft = max(stacks[1 - s] - pc[1 - s] - sbet[1 - s], 0)
+        max_to = min(sbet[s] + left, sbet[1 - s] + oleft)   # most that can matter: effective stack
+        min_to = min(cur + last_inc, max_to)                # smallest legal raise-to
         row = dict(
+            cur_bet_bb=cur / bb_amt, min_raise_to_bb=min_to / bb_amt, max_raise_to_bb=max_to / bb_amt,
             hand_idx=-1, seat=s, actor=players[s], other=players[1 - s],
             is_sb=int(s == sb), street=street,
             pot_bb=pot / bb_amt, to_call_bb=to_call / bb_amt, to_call_pot=to_call / pot,
@@ -117,7 +123,7 @@ def hand_to_rows(h: dict, amount_mode: str = "street") -> tuple[list[dict], int]
             facing_bet=int(to_call > 0), n_board=len(board),
             board_paired=bfeat[0], board_max_suit=bfeat[1], board_high=bfeat[2],
             last_own_class=last[s], last_opp_class=last[1 - s],
-            priv_hole=hole.get(s, ""), raise_to_bb=np.nan, raise_frac_pot=np.nan,
+            priv_hole=hole.get(s, ""), hole_opp=hole.get(1 - s, ""), board="".join(board), raise_to_bb=np.nan, raise_frac_pot=np.nan,
         )
         if kind == "f":
             cls = FOLD
@@ -134,6 +140,7 @@ def hand_to_rows(h: dict, amount_mode: str = "street") -> tuple[list[dict], int]
             cls = ALLIN if total_after >= stacks[s] else raise_bucket(frac)
             row["raise_to_bb"], row["raise_frac_pot"] = to / bb_amt, frac
             sbet[s] = min(to, sbet[s] + left)
+            last_inc = max(last_inc, to - cur)
             n_raises += 1
         row["cls"] = cls
         rows.append(row)
@@ -177,13 +184,13 @@ def _safe(name: str) -> str:
     return re.sub(r"[^\w.\-]", "_", name)
 
 
-_STR_COLS = ["actor", "other", "match_id", "file", "entity", "other_entity", "priv_hole"]
+_STR_COLS = ["actor", "other", "match_id", "file", "entity", "other_entity", "priv_hole", "hole_opp", "board"]
 
 
 def _compact(df: pd.DataFrame, keep_hole: bool = False) -> pd.DataFrame:
     """Shrink memory ~5x: drop hole cards, downcast numbers, arrow-backed strings."""
     if not keep_hole:
-        df = df.drop(columns="priv_hole", errors="ignore")
+        df = df.drop(columns=["priv_hole", "hole_opp"], errors="ignore")
     for c in df.columns:
         if c in _STR_COLS:
             df[c] = df[c].astype("string[pyarrow]")

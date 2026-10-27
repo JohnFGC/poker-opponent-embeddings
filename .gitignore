@@ -1,1 +1,9 @@
 cache/
+cache/
+*.log
+*.csv
+.ipynb_checkpoints/
+__pycache__/
+.Trash-*/
+.virtual_documents/
+lost+found/
