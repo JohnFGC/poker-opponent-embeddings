@@ -7,3 +7,4 @@ __pycache__/
 .Trash-*/
 .virtual_documents/
 lost+found/
+*.pt
