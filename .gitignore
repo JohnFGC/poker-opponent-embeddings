@@ -8,3 +8,5 @@ __pycache__/
 .virtual_documents/
 lost+found/
 *.pt
+*.pkl
+*.pkl
