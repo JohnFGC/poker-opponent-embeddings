@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/home/ec2-user/SageMaker/poker-opponent-embeddings/stage_a_loader.py", line 331, in <module>
+    inspect(yrs or ALL_YEARS)
+  File "/home/ec2-user/SageMaker/poker-opponent-embeddings/stage_a_loader.py", line 315, in inspect
+    paths, _ = select_files(files, y, per_entry=1)
+  File "/home/ec2-user/SageMaker/poker-opponent-embeddings/stage_a_loader.py", line 144, in select_files
+    ents = entries_from_filename(fn, year)
+  File "/home/ec2-user/SageMaker/poker-opponent-embeddings/stage_a_loader.py", line 56, in entries_from_filename
+    raise IndexError(fn)
+IndexError: 2011-2p-nolimit.Lucky7.POMPEIA.run-73.perm-1.phhs

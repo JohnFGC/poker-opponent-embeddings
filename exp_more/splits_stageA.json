@@ -1,0 +1,48 @@
+{
+ "val": [
+  "hitcz",
+  "hugh",
+  "nyx"
+ ],
+ "test": [
+  "koypetition",
+  "liacc",
+  "pokercnn",
+  "robotshark",
+  "sartre",
+  "simplerule",
+  "slumbot",
+  "spewy"
+ ],
+ "train": [
+  "act",
+  "ashe",
+  "azure",
+  "bluffbot",
+  "c4tw",
+  "dcubot",
+  "eldonatoro",
+  "entropy",
+  "feste",
+  "hibiscusbiscuit",
+  "hyperborean",
+  "intermission",
+  "kempfer",
+  "littlerock",
+  "lucifer",
+  "lucky",
+  "neo",
+  "pijaibot",
+  "player",
+  "pokerbot",
+  "pokerbotslo",
+  "pompeia",
+  "pppimc",
+  "prelude",
+  "proteus",
+  "rembrant",
+  "tartanian",
+  "uni"
+ ],
+ "test_seed": 53
+}

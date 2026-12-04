@@ -1,0 +1,28 @@
+arch   hid seeds   params  val mean  val sd    tr_end   val_end
+gru      4     2     1843    0.9645  0.0119    0.8861    0.9677
+gru      8     2     2495    0.9134  0.0142    0.8741    0.9230
+gru     12     2     3243    0.9086  0.0141    0.8654    0.9222
+gru     16     2     4087    0.9099  0.0039    0.8618    0.9196
+gru     24     2     6063    0.9078  0.0056    0.8552    0.9132
+gru     64     3    21703    0.9126  0.0041    0.8457    0.9321
+lstm     4     2     1943    0.9899  0.0240    0.8967    1.0056
+lstm     8     2     2727    0.9528  0.0367    0.8779    0.9570
+lstm    12     2     3639    0.9531  0.0166    0.8667    0.9722
+lstm    16     2     4679    0.9269  0.0319    0.8606    0.9387
+lstm    24     2     7143    0.9385  0.0201    0.8590    0.9734
+lstm    64     3    27143    0.9589  0.0210    0.8479    0.9977
+tf       4     2     1795    1.0030  0.0488    0.8770    1.0199
+tf       8     2     2559    0.9393  0.0096    0.8572    0.9620
+tf      12     2     3579    0.9274  0.0008    0.8496    0.9467
+tf      16     2     4855    0.9244  0.0042    0.8492    0.9550
+tf      24     2     8175    0.9308  0.0127    0.8370    0.9554
+tf      64     3    40135    0.9306  0.0078    0.8294    0.9996
+
+Choice per architecture (1 layer; tol = 0.005 on the mean over seeds):
+  gru   best hidden 24 (0.9078) | smallest within tol: hidden 12 (0.9086, 3243 params)
+  lstm  best hidden 16 (0.9269) | smallest within tol: hidden 16 (0.9269, 4679 params)
+  tf    best hidden 16 (0.9244) | smallest within tol: hidden 12 (0.9274, 3579 params)
+
+S3 launch with these sizes:
+  nohup bash launch_job.sh s3 "bash s3_all.sh 12 16 12" > launch_s3.log 2>&1 &
+wrote s2b_table.csv, s2b_sizes.png/.pdf

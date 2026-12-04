@@ -1,0 +1,37 @@
+68 runs, models ['gru', 'lstm', 'tf', 'stats'], searched: ['lr', 'wd', 'drop', 'batch']
+
+GRU (hidden 12, 1 layer): 17 trials
+  trial        lr        wd   drop  batch      val    last3   best    train
+  t04   2.48e-03   5.2e-06   0.23     64   0.8851   0.9369   2200   0.8680
+  t00*  1.00e-03   0.0e+00   0.10    128   0.8916   0.9078   4000   0.8556
+  t10   1.27e-03   7.5e-06   0.21    240   0.8924   0.9087   2600   0.8591
+  best vs default (* = trial 0): +0.0066 NLL (single seeds: below ~0.01 is noise)
+  rank correlation with val NLL (negative = larger value is better): lr -0.71, wd +0.28, drop +0.03, batch +0.01
+
+LSTM (hidden 16, 1 layer): 17 trials
+  trial        lr        wd   drop  batch      val    last3   best    train
+  t00*  1.00e-03   0.0e+00   0.10    128   0.9089   0.9204   4000   0.8622
+  t10   1.27e-03   7.5e-06   0.21    240   0.9110   0.9434   1800   0.8799
+  t05   3.35e-03   2.5e-04   0.44     56   0.9178   0.9339   2800   0.8713
+  best vs default (* = trial 0): +0.0000 NLL (single seeds: below ~0.01 is noise)
+  rank correlation with val NLL (negative = larger value is better): lr -0.59, wd +0.35, drop -0.13, batch -0.01
+
+Transformer (hidden 12, 1 layer): 17 trials
+  trial        lr        wd   drop  batch      val    last3   best    train
+  t02   7.09e-03   1.9e-04   0.19     88   0.9074   0.9776   2800   0.8618
+  t04   2.48e-03   5.2e-06   0.23     64   0.9137   0.9631   2800   0.8461
+  t15   8.39e-03   1.1e-03   0.11     48   0.9160   0.9925   2400   0.8965
+  t00*  1.00e-03   0.0e+00   0.10    128   0.9323   0.9404   4000   0.8478
+  best vs default (* = trial 0): +0.0249 NLL (single seeds: below ~0.01 is noise)
+  rank correlation with val NLL (negative = larger value is better): lr -0.54, wd -0.09, drop -0.33, batch +0.18
+
+hand-crafted stats (hidden 64, 1 layer): 17 trials
+  trial        lr        wd   drop  batch      val    last3   best    train
+  t02   7.09e-03   1.9e-04   0.19     88   0.8896   0.9684   2800   0.8678
+  t05   3.35e-03   2.5e-04   0.44     56   0.9034   0.9318   3600   0.8787
+  t16   4.32e-03   1.5e-05   0.04     40   0.9080   0.9239   1600   0.8881
+  t00*  1.00e-03   0.0e+00   0.10    128   0.9417   0.9530   4000   0.8688
+  best vs default (* = trial 0): +0.0521 NLL (single seeds: below ~0.01 is noise)
+  rank correlation with val NLL (negative = larger value is better): lr -0.94, wd -0.06, drop +0.21, batch +0.25
+
+wrote s3_table.csv, s3_search.png/.pdf

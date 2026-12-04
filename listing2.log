@@ -1,0 +1,19 @@
+2009: 0 unique raw files, 0 entries, 0 unparsed names
+    no match; .phhs folders under 2009: 4
+       9258  data/annual-computer-poker-competition/competitions/2009/logs/limit2009logs/limitFINAL   e.g. limitHU.MANZANA.Rockhopper.match90fwd.phhs
+       1200  data/annual-computer-poker-competition/competitions/2009/logs/nolimit2009logs/nolimitFINAL   e.g. nolimitHU.Tartanian3.BluffBot4.match18fwd.phhs
+      13076  data/annual-computer-poker-competition/competitions/2009/logs/ring2009logs/ringFINAL   e.g. ring67.dpp.dcu3pl.HyperboreanRing-BR.phhs
+       3900  data/annual-computer-poker-competition/competitions/2009/logs/tommydcurb/limitOtherFiles   e.g. limitHU.tommybot.GGValuta.match105rev.phhs
+    entries: {}
+2011: 5400 unique raw files, 0 entries, 5400 unparsed names
+     data/annual-computer-poker-competition/competitions/2011/logs/acpc_2011_2p_nolimit/2011/logs/2p_nolimit/2011-2p-nolimit.Hyperborean-2011-2p-nolimit-iro.Lucky7.run-0.perm-0.phhs
+     data/annual-computer-poker-competition/competitions/2011/logs/acpc_2011_2p_nolimit/2011/logs/2p_nolimit/2011-2p-nolimit.Hyperborean-2011-2p-nolimit-iro.Lucky7.run-0.perm-1.phhs
+     data/annual-computer-poker-competition/competitions/2011/logs/acpc_2011_2p_nolimit/2011/logs/2p_nolimit/2011-2p-nolimit.Hyperborean-2011-2p-nolimit-iro.Lucky7.run-1.perm-0.phhs
+    entries: {}
+    unparsed e.g.: ['2011-2p-nolimit.Hyperborean-2011-2p-nolimit-iro.Lucky7.run-0.perm-0.phhs', '2011-2p-nolimit.Hyperborean-2011-2p-nolimit-iro.Lucky7.run-0.perm-1.phhs', '2011-2p-nolimit.Hyperborean-2011-2p-nolimit-iro.Lucky7.run-1.perm-0.phhs']
+2012: 5800 unique raw files, 0 entries, 5800 unparsed names
+     data/annual-computer-poker-competition/competitions/2012/logs/acpc_2012_2p_nolimit/acpc/2012/logs/2p_nolimit/2012-2p-nolimit.azure_sky.dcubot.run-0.perm-0.phhs
+     data/annual-computer-poker-competition/competitions/2012/logs/acpc_2012_2p_nolimit/acpc/2012/logs/2p_nolimit/2012-2p-nolimit.azure_sky.dcubot.run-0.perm-1.phhs
+     data/annual-computer-poker-competition/competitions/2012/logs/acpc_2012_2p_nolimit/acpc/2012/logs/2p_nolimit/2012-2p-nolimit.azure_sky.dcubot.run-1.perm-0.phhs
+    entries: {}
+    unparsed e.g.: ['2012-2p-nolimit.azure_sky.dcubot.run-0.perm-0.phhs', '2012-2p-nolimit.azure_sky.dcubot.run-0.perm-1.phhs', '2012-2p-nolimit.azure_sky.dcubot.run-1.perm-0.phhs']

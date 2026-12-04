@@ -1,0 +1,3 @@
+nohup: ignoring input
+start Thu Dec  3 22:18:50 UTC 2026: python -u run_final.py
+workers finished Thu Dec  3 22:43:56 UTC 2026, exit codes: 0 0

@@ -1,0 +1,35 @@
+nohup: ignoring input
+copied 32 scripts and 4 frozen files (checksums verified) into exp_more/
+before  training sequences  498 | training decisions   1591416 | matches per training bot: min 8, median 8, max 22
+2009: 1179 eligible new files, selected 21 (new matches per entry: min 8, max 10)
+  fetched 10/21
+  fetched 20/21
+2010: 4176 eligible new files, selected 28 (new matches per entry: min 8, max 8)
+  fetched 10/28
+  fetched 20/28
+2011: 2782 eligible new files, selected 26 (new matches per entry: min 8, max 10)
+  fetched 10/26
+  fetched 20/26
+2012: 3077 eligible new files, selected 32 (new matches per entry: min 8, max 8)
+  fetched 10/32
+  fetched 20/32
+  fetched 30/32
+2013: 1253 eligible new files, selected 29 (new matches per entry: min 8, max 9)
+  fetched 10/29
+  fetched 20/29
+2014: 4463 eligible new files, selected 49 (new matches per entry: min 8, max 9)
+  fetched 10/49
+  fetched 20/49
+  fetched 30/49
+  fetched 40/49
+2016: 860 eligible new files, selected 21 (new matches per entry: min 8, max 9)
+  fetched 10/21
+  fetched 20/21
+2017: 2543 eligible new files, selected 29 (new matches per entry: min 8, max 10)
+  fetched 10/29
+  fetched 20/29
+after   training sequences  968 | training decisions   3116773 | matches per training bot: min 16, median 16, max 31
+added 470 sequences; wrote exp_more/cache_stageA/seqs_2009-2010-2011-2012-2013-2014-2016-2017.pkl
+validation/test sequences unchanged: 262
+
+next: cd exp_more   (all scripts run from there; the frozen validation and test files are identical copies)

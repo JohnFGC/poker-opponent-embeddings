@@ -1,0 +1,17 @@
+arch   hid seeds val mean   val sd
+gru      4     2   0.9645   0.0119
+gru      8     2   0.9134   0.0142
+gru     12     2   0.9086   0.0141
+gru     16     1   0.9127      nan
+gru     24     1   0.9118      nan
+lstm     4     2   0.9899   0.0240
+lstm     8     2   0.9528   0.0367
+lstm    12     2   0.9531   0.0166
+lstm    16     1   0.9495      nan
+lstm    24     1   0.9527      nan
+tf       4     2   1.0030   0.0488
+tf       8     2   0.9393   0.0096
+tf      12     2   0.9274   0.0008
+tf      16     1   0.9273      nan
+tf      24     1   0.9397      nan
+24 runs (hidden 16/24 seed 0 live in s2_runs/)

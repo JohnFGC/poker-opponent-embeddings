@@ -1,0 +1,6 @@
+train  teams=28  bots=57  seqs=498  decisions=1591416
+val    teams=3   bots=11  seqs=108  decisions=331925
+test   teams=8   bots=17  seqs=154  decisions=485472
+train fit: bots=57 seqs=422 | train-dev: bots=57 seqs=76
+sizes: [4, 8, 15, 29, 57] | 2016 train bots: 5
+saved test_set.pt | test decisions per team: {'koypetition': 400, 'liacc': 400, 'pokercnn': 400, 'robotshark': 400, 'sartre': 400, 'simplerule': 400, 'slumbot': 400, 'spewy': 400}

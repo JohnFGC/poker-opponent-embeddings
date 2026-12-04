@@ -1,0 +1,10 @@
+2010: 5600 unique raw files, 8 entries, 0 unparsed names
+     data/annual-computer-poker-competition/competitions/2010/logs/acpc_2010_2PNOLIMIT/2P_NOLIMIT/Hyperborean_iro-Hyperborean_tbr.1021818114.dealer.phhs
+     data/annual-computer-poker-competition/competitions/2010/logs/acpc_2010_2PNOLIMIT/2P_NOLIMIT/Hyperborean_iro-Hyperborean_tbr.1056998054.dealer.phhs
+     data/annual-computer-poker-competition/competitions/2010/logs/acpc_2010_2PNOLIMIT/2P_NOLIMIT/Hyperborean_iro-Hyperborean_tbr.1070076231.dealer.phhs
+    entries: {'Hyperborean_iro': 1400, 'Hyperborean_tbr': 1400, 'PokerBotSLO': 1400, 'SartreNL': 1400, 'Tartanian4_iro': 1400, 'Tartanian4_tbr': 1400, 'c4tw_iro': 1400, 'c4tw_tbr': 1400}
+2013: 6612 unique raw files, 14 entries, 0 unparsed names
+     data/annual-computer-poker-competition/competitions/2013/logs/2pn_logs/logs/2013_2pn/2pn.HITSZ_CS_13.Sartre.0.0.phhs
+     data/annual-computer-poker-competition/competitions/2013/logs/2pn_logs/logs/2013_2pn/2pn.HITSZ_CS_13.Sartre.0.1.phhs
+     data/annual-computer-poker-competition/competitions/2013/logs/2pn_logs/logs/2013_2pn/2pn.HITSZ_CS_13.Sartre.1.0.phhs
+    entries: {'HITSZ_CS_13': 952, 'Sartre': 1064, 'entropy': 956, 'hugh': 1094, 'hyperborean_iro': 1286, 'hyperborean_tbr': 808, 'kempfer': 980, 'koypetition': 336, 'liacc': 1114, 'littlerock': 1062, 'neo_poker_lab': 594, 'nyx': 1056, 'slumbot': 1294, 'tartanian6': 628}

@@ -1,0 +1,43 @@
+27 points (24 from S2, 3 S1 defaults) | reference at 57 bots: {'state': 1.1823, 'stats': 0.9333}
+
+arch  source      hid lay   params     val  best traindev  tr_best   tr_end  val_end
+gru   s2            8   2     2927  0.9251  3800   0.8376   0.8756   0.8755   0.9275
+gru   s2           16   1     4087  0.9071  1600   0.8424   0.8913   0.8637   0.9177
+gru   s2           24   1     6063  0.9038  3400   0.8326   0.8648   0.8541   0.9096
+gru   s2           20   3    10067  0.9327  2400   0.8402   0.8850   0.8563   0.9454
+gru   s2           32   2    14759  0.9226  3400   0.8317   0.8597   0.8508   0.9315
+gru   s1_default   64   1    21703  0.9126  3500   0.8223   0.8629   0.8457   0.9321
+gru   s2           56   3    56111  0.9330  1600   0.8474   0.8861   0.8384   0.9613
+gru   s2          124   1    63163  0.9136  2400   0.8353   0.8735   0.8400   0.9269
+gru   s2           76   2    63379  0.9366  2400   0.8334   0.8662   0.8395   0.9759
+lstm  s2            8   2     3303  1.0427  3400   0.8511   0.8860   0.8755   1.0446
+lstm  s2           16   1     4679  0.9043  3800   0.8371   0.8681   0.8639   0.9149
+lstm  s2           24   1     7143  0.9243  2400   0.8387   0.8867   0.8582   0.9727
+lstm  s2           20   3    12567  0.9685  1600   0.8893   0.9324   0.8815   0.9997
+lstm  s2           32   2    18567  0.9510  2400   0.8412   0.8812   0.8465   0.9595
+lstm  s1_default   64   1    27143  0.9589  1750   0.8611   0.8976   0.8479   0.9977
+lstm  s2           56   3    73191  0.9500  3800   0.8242   0.8436   0.8421   0.9716
+lstm  s2          124   1    81143  0.9455  1600   0.8529   0.8839   0.8358   0.9891
+lstm  s2           76   2    82455  0.9557  1600   0.8598   0.8903   0.8391   0.9614
+tf    s2            8   2     3159  0.9204  3400   0.8356   0.8585   0.8512   0.9396
+tf    s2           16   1     4855  0.9214  2000   0.8347   0.8662   0.8528   0.9543
+tf    s2           24   1     8175  0.9218  2400   0.8240   0.8542   0.8392   0.9423
+tf    s2           20   3    13227  0.9258  1600   0.8325   0.8588   0.8301   0.9432
+tf    s2           32   2    21063  0.9459  1600   0.8308   0.8610   0.8288   1.0029
+tf    s1_default   64   1    40135  0.9306  1250   0.8397   0.8734   0.8294   0.9996
+tf    s2           56   3    83103  0.9629  3200   0.8041   0.8298   0.8208   1.0034
+tf    s2           76   2   101759  0.9660  1600   0.8291   0.8518   0.8259   1.0071
+tf    s2          124   1   136075  0.9697   600   0.8667   0.9095   0.8274   1.0407
+
+Per archetype (val = best checkpoint at K=25; tol = 0.005):
+  gru   best 0.9038 (hid 24, 1 layers, 6063 params) | smallest within tol: hid 16, 1 layers, 0.9071 | quadratic fit minimum at ~3925 params (0.9160)
+        trend per decade of parameters: val +0.0095 (roughly flat), train(end) -0.0228 (improves with size)
+  lstm  best 0.9043 (hid 16, 1 layers, 4679 params) | smallest within tol: hid 16, 1 layers, 0.9043 | quadratic fit minimum at ~24923 params (0.9401)
+        trend per decade of parameters: val -0.0142 (improves with size), train(end) -0.0248 (improves with size)
+  tf    best 0.9204 (hid 8, 2 layers, 3159 params) | smallest within tol: hid 8, 2 layers, 0.9204 | quadratic fit minimum at ~3159 params (0.9205)
+        trend per decade of parameters: val +0.0320 (gets worse with size), train(end) -0.0167 (improves with size)
+
+Recommendation: LSTM, hidden 16, 1 layers (val 0.9043, 4679 params). Within tol of the best: gru, lstm
+Reading: if val AND train(end) both improve with size, the models are bias-limited (tune towards less regularization / more capacity); if train improves but val does not, they are variance-limited (more regularization, lower lr, early stopping).
+
+wrote s2_table.csv, s2_capacity.png/.pdf (hollow marker = S1 default model)

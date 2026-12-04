@@ -1,0 +1,15 @@
+2009: 1200 unique raw files, 5 entries, 0 unparsed names
+     data/annual-computer-poker-competition/competitions/2009/logs/nolimit2009logs/nolimitFINAL/nolimitHU.HyperboreanNL-BR.BluffBot4.match0fwd.phhs
+     data/annual-computer-poker-competition/competitions/2009/logs/nolimit2009logs/nolimitFINAL/nolimitHU.HyperboreanNL-BR.BluffBot4.match0rev.phhs
+     data/annual-computer-poker-competition/competitions/2009/logs/nolimit2009logs/nolimitFINAL/nolimitHU.HyperboreanNL-BR.BluffBot4.match10fwd.phhs
+    entries: {'BluffBot4': 480, 'HyperboreanNL-BR': 480, 'HyperboreanNL-Eqm': 480, 'Tartanian3': 480, 'Tartanian3RM': 480}
+2011: 5400 unique raw files, 8 entries, 0 unparsed names
+     data/annual-computer-poker-competition/competitions/2011/logs/acpc_2011_2p_nolimit/2011/logs/2p_nolimit/2011-2p-nolimit.Hyperborean-2011-2p-nolimit-iro.Lucky7.run-0.perm-0.phhs
+     data/annual-computer-poker-competition/competitions/2011/logs/acpc_2011_2p_nolimit/2011/logs/2p_nolimit/2011-2p-nolimit.Hyperborean-2011-2p-nolimit-iro.Lucky7.run-0.perm-1.phhs
+     data/annual-computer-poker-competition/competitions/2011/logs/acpc_2011_2p_nolimit/2011/logs/2p_nolimit/2011-2p-nolimit.Hyperborean-2011-2p-nolimit-iro.Lucky7.run-1.perm-0.phhs
+    entries: {'Hyperborean-2011-2p-nolimit-iro': 1200, 'Hyperborean-2011-2p-nolimit-tbr': 1200, 'Lucky7': 1400, 'POMPEIA': 1400, 'Rembrant': 1400, 'SartreNL': 1400, 'hugh': 1400, 'player_kappa_nl': 1400}
+2012: 5800 unique raw files, 11 entries, 0 unparsed names
+     data/annual-computer-poker-competition/competitions/2012/logs/acpc_2012_2p_nolimit/acpc/2012/logs/2p_nolimit/2012-2p-nolimit.azure_sky.dcubot.run-0.perm-0.phhs
+     data/annual-computer-poker-competition/competitions/2012/logs/acpc_2012_2p_nolimit/acpc/2012/logs/2p_nolimit/2012-2p-nolimit.azure_sky.dcubot.run-0.perm-1.phhs
+     data/annual-computer-poker-competition/competitions/2012/logs/acpc_2012_2p_nolimit/acpc/2012/logs/2p_nolimit/2012-2p-nolimit.azure_sky.dcubot.run-1.perm-0.phhs
+    entries: {'azure_sky': 1000, 'dcubot': 1000, 'hugh': 1000, 'hyperborean': 1200, 'little_rock': 1000, 'lucky7_12': 1000, 'neo_poker_lab': 1200, 'sartre': 1000, 'spewy_louie': 1000, 'tartanian5': 1200, 'uni_mb_poker': 1000}

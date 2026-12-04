@@ -1,0 +1,6 @@
+model              trial   val NLL@25         ensemble
+state-only         t99     1.2010+-0.0047      1.2003
+GRU                t10     0.9059+-0.0064      0.9008
+LSTM               t05     0.9335+-0.0117      0.9213
+Transformer        t00     0.9155+-0.0100      0.9075
+hand-crafted stats t02     0.9148+-0.0024      0.9091

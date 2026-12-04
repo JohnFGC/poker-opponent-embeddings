@@ -1,0 +1,127 @@
+nohup: ignoring input
+2009: 1200 unique files, selected 21; per-entry counts: {'BluffBot4': 8, 'HyperboreanNL-BR': 8, 'HyperboreanNL-Eqm': 8, 'Tartanian3': 8, 'Tartanian3RM': 10}
+  fetched 10/21
+  fetched 20/21
+2010: 5600 unique files, selected 32; per-entry counts: {'Hyperborean_iro': 8, 'Hyperborean_tbr': 8, 'PokerBotSLO': 8, 'SartreNL': 8, 'Tartanian4_iro': 8, 'Tartanian4_tbr': 8, 'c4tw_iro': 8, 'c4tw_tbr': 8}
+  fetched 10/32
+  fetched 20/32
+  fetched 30/32
+2011: 5400 unique files, selected 32; per-entry counts: {'Hyperborean-2011-2p-nolimit-iro': 8, 'Hyperborean-2011-2p-nolimit-tbr': 8, 'Lucky7': 8, 'POMPEIA': 8, 'Rembrant': 8, 'SartreNL': 8, 'hugh': 8, 'player_kappa_nl': 8}
+  fetched 10/32
+  fetched 20/32
+  fetched 30/32
+2012: 5800 unique files, selected 44; per-entry counts: {'azure_sky': 8, 'dcubot': 8, 'hugh': 8, 'hyperborean': 8, 'little_rock': 8, 'lucky7_12': 8, 'neo_poker_lab': 8, 'sartre': 8, 'spewy_louie': 8, 'tartanian5': 8, 'uni_mb_poker': 8}
+  fetched 10/44
+  fetched 20/44
+  fetched 30/44
+  fetched 40/44
+2013: 6612 unique files, selected 61; per-entry counts: {'Sartre': 8, 'entropy': 8, 'hugh': 8, 'hyperborean_iro': 8, 'hyperborean_tbr': 8, 'kempfer': 8, 'koypetition': 8, 'liacc': 8, 'littlerock': 8, 'neo_poker_lab': 8, 'nyx': 8, 'slumbot': 8, 'tartanian6': 8}
+  fetched 10/61
+  fetched 20/61
+  fetched 30/61
+  fetched 40/61
+  fetched 50/61
+  fetched 60/61
+2014: 8008 unique files, selected 62; per-entry counts: {'Feste_iro': 8, 'Feste_tbr': 8, 'HibiscusBiscuit': 8, 'Hyperborean_iro': 8, 'Hyperborean_tbr': 8, 'KEmpfer': 8, 'LittleRock': 8, 'Lucifer': 8, 'Nyx': 8, 'PijaiBot': 8, 'Prelude': 8, 'Rembrant3': 8, 'SartreNLExp': 8, 'Slumbot': 8, 'Tartanian7': 8}
+  fetched 10/62
+  fetched 20/62
+  fetched 30/62
+  fetched 40/62
+  fetched 50/62
+  fetched 60/62
+2017: 15250 unique files, selected 62; per-entry counts: {'ASHE': 8, 'ElDonatoro': 8, 'Feste': 8, 'Hugh_iro': 8, 'Hugh_tbr': 8, 'Intermission': 8, 'PPPIMC': 8, 'PokerBot5': 8, 'PokerCNN': 8, 'Rembrant6': 8, 'RobotShark_iro': 8, 'RobotShark_tbr': 8, 'SimpleRule': 8, 'Slumbot': 8}
+  fetched 10/62
+  fetched 20/62
+  fetched 30/62
+  fetched 40/62
+  fetched 50/62
+  fetched 60/62
+team            role   years            bots  seqs  decisions
+act             -      2016                1    22      67665
+ashe            -      2017                1     8      24611
+azure           -      2012                1     8      26592
+bluffbot        -      2009                1     8      26294
+c4tw            -      2010                2    16      53439
+dcubot          -      2012                1     8      24080
+eldonatoro      -      2017                1     8      25448
+entropy         -      2013                1     8      26336
+feste           -      2014,2017           3    24      76455
+hibiscusbiscuit -      2014                1     8      25408
+hitcz           -      2016                1    12      34858
+hugh            -      2011,2012,2013,2016,2017    6    54     169954
+hyperborean     -      2009,2010,2011,2012,2013,2014   11    88     278873
+intermission    -      2017                1     8      24696
+kempfer         -      2013,2014,2016      3    28      90418
+koypetition     -      2013                1     8      24509
+liacc           -      2013                1     8      25588
+littlerock      -      2012,2013,2014      3    24      75661
+lucifer         -      2014                1     8      23527
+lucky           -      2011,2012           2    16      50161
+neo             -      2012,2013           2    16      49853
+nyx             -      2013,2014,2016      4    42     127113
+pijaibot        -      2014                1     8      25880
+player          -      2011                1     8      24769
+pokerbot        -      2017                1     8      24663
+pokerbotslo     -      2010                1     8      28782
+pokercnn        -      2016,2017           2    20      62846
+pompeia         -      2011                1     8      27405
+pppimc          -      2017                1     8      27216
+prelude         -      2014                1     8      24947
+proteus         -      2016                1    14      44250
+rembrant        -      2011,2014,2016,2017    4    36     118388
+robotshark      -      2017                2    16      48190
+sartre          -      2010,2011,2012,2013,2014    5    40     133375
+simplerule      -      2017                1     8      26850
+slumbot         -      2013,2014,2016,2017    4    46     139505
+spewy           -      2012                1     8      24609
+tartanian       -      2009,2010,2012,2013,2014,2016    8    78     250549
+uni             -      2012                1     8      25050
+TOTAL teams=39 bots=85 seqs=760
+split: {'train': ['act', 'ashe', 'azure', 'c4tw', 'eldonatoro', 'entropy', 'feste', 'hibiscusbiscuit', 'intermission', 'kempfer', 'koypetition', 'liacc', 'littlerock', 'lucifer', 'lucky', 'neo', 'pijaibot', 'player', 'pokerbotslo', 'pompeia', 'prelude', 'proteus', 'rembrant', 'robotshark', 'sartre', 'simplerule', 'spewy', 'uni'], 'val': ['hitcz', 'hugh', 'nyx'], 'test': ['bluffbot', 'dcubot', 'hyperborean', 'pokerbot', 'pokercnn', 'pppimc', 'slumbot', 'tartanian']}
+team            role   years            bots  seqs  decisions
+act             train  2016                1    22      67665
+ashe            train  2017                1     8      24611
+azure           train  2012                1     8      26592
+bluffbot        test   2009                1     8      26294
+c4tw            train  2010                2    16      53439
+dcubot          test   2012                1     8      24080
+eldonatoro      train  2017                1     8      25448
+entropy         train  2013                1     8      26336
+feste           train  2014,2017           3    24      76455
+hibiscusbiscuit train  2014                1     8      25408
+hitcz           val    2016                1    12      34858
+hugh            val    2011,2012,2013,2016,2017    6    54     169954
+hyperborean     test   2009,2010,2011,2012,2013,2014   11    88     278873
+intermission    train  2017                1     8      24696
+kempfer         train  2013,2014,2016      3    28      90418
+koypetition     train  2013                1     8      24509
+liacc           train  2013                1     8      25588
+littlerock      train  2012,2013,2014      3    24      75661
+lucifer         train  2014                1     8      23527
+lucky           train  2011,2012           2    16      50161
+neo             train  2012,2013           2    16      49853
+nyx             val    2013,2014,2016      4    42     127113
+pijaibot        train  2014                1     8      25880
+player          train  2011                1     8      24769
+pokerbot        test   2017                1     8      24663
+pokerbotslo     train  2010                1     8      28782
+pokercnn        test   2016,2017           2    20      62846
+pompeia         train  2011                1     8      27405
+pppimc          test   2017                1     8      27216
+prelude         train  2014                1     8      24947
+proteus         train  2016                1    14      44250
+rembrant        train  2011,2014,2016,2017    4    36     118388
+robotshark      train  2017                2    16      48190
+sartre          train  2010,2011,2012,2013,2014    5    40     133375
+simplerule      train  2017                1     8      26850
+slumbot         test   2013,2014,2016,2017    4    46     139505
+spewy           train  2012                1     8      24609
+tartanian       test   2009,2010,2012,2013,2014,2016    8    78     250549
+uni             train  2012                1     8      25050
+TOTAL teams=39 bots=85 seqs=760
+split           n   fold   limp  raise  allin
+train     1242862  0.193  0.342  0.361  0.013
+val        331925  0.310  0.175  0.395  0.002
+test       834026  0.174  0.286  0.402  0.001
+extreme teams -> {'lucifer': 'train', 'simplerule': 'train', 'pppimc': 'test'}
+NOT FROZEN: rerun with --seed N to redraw, or add --freeze to write splits_stageA.json

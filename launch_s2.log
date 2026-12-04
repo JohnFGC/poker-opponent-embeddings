@@ -1,0 +1,5 @@
+nohup: ignoring input
+start Thu Dec  3 04:55:06 UTC 2026: python -u run_s2.py --n_bots 57 --steps 4000 --every 200
+workers finished Thu Dec  3 05:53:33 UTC 2026, exit codes: 0 0
+stopping instance CS230FinalProject
+stop exit code: 0

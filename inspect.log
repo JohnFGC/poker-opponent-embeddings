@@ -1,0 +1,40 @@
+2010 c4tw_tbr-SartreNL.8748142.dealer.phhs hands: 3000
+  keys: ['_results', 'actions', 'ante_trimming_status', 'antes', 'blinds_or_straddles', 'hand', 'min_bet', 'players', 'starting_stacks', 'variant']
+  blinds [50, 100] stacks [20000, 20000] players ['c4tw_tbr', 'SartreNL']
+  actions[:8]: ['d dh p1 Td7d', 'd dh p2 As3s', 'p2 cbr 300', 'p1 cbr 700', 'p2 cc', 'd db 5dKc6s', 'p1 cbr 675', 'p2 f']
+2010 Hyperborean_tbr-c4tw_tbr.584302579.dealer.phhs hands: 3000
+  keys: ['_results', 'actions', 'ante_trimming_status', 'antes', 'blinds_or_straddles', 'hand', 'min_bet', 'players', 'starting_stacks', 'variant']
+  blinds [50, 100] stacks [20000, 20000] players ['Hyperborean_tbr', 'c4tw_tbr']
+  actions[:8]: ['d dh p1 4hAs', 'd dh p2 9c2d', 'p2 cbr 350', 'p1 cc', 'd db TsQh7s', 'p1 cc', 'p2 cbr 600', 'p1 f']
+2013 2pn.liacc.neo_poker_lab.20.0.phhs hands: 3000
+  keys: ['_results', 'actions', 'ante_trimming_status', 'antes', 'blinds_or_straddles', 'hand', 'min_bet', 'players', 'starting_stacks', 'variant']
+  blinds [50, 100] stacks [20000, 20000] players ['liacc', 'neo_poker_lab']
+  actions[:8]: ['d dh p1 3d7c', 'd dh p2 3hJc', 'p2 f']
+2013 2pn.Sartre.nyx.31.0.phhs hands: 3000
+  keys: ['_results', 'actions', 'ante_trimming_status', 'antes', 'blinds_or_straddles', 'hand', 'min_bet', 'players', 'starting_stacks', 'variant']
+  blinds [50, 100] stacks [20000, 20000] players ['Sartre', 'nyx']
+  actions[:8]: ['d dh p1 9h3h', 'd dh p2 3sAh', 'p2 cbr 355', 'p1 cc', 'd db 7h6s4s', 'p1 cc', 'p2 cc', 'd db 2d']
+2014 2pn.Prelude.Hyperborean_iro.162.0.phhs hands: 3000
+  keys: ['_results', 'actions', 'ante_trimming_status', 'antes', 'blinds_or_straddles', 'hand', 'min_bet', 'players', 'starting_stacks', 'variant']
+  blinds [50, 100] stacks [20000, 20000] players ['Prelude', 'Hyperborean_iro']
+  actions[:8]: ['d dh p1 QhTh', 'd dh p2 4h5s', 'p2 cbr 300', 'p1 cc', 'd db 3s2dAc', 'p1 cc', 'p2 cbr 390', 'p1 f']
+2014 2pn.SartreNLExp.HibiscusBiscuit.1.1.phhs hands: 3000
+  keys: ['_results', 'actions', 'ante_trimming_status', 'antes', 'blinds_or_straddles', 'hand', 'min_bet', 'players', 'starting_stacks', 'variant']
+  blinds [50, 100] stacks [20000, 20000] players ['HibiscusBiscuit', 'SartreNLExp']
+  actions[:8]: ['d dh p1 8s6c', 'd dh p2 9sAh', 'p2 cbr 300', 'p1 f']
+2016 act1_2pn_2016.hitcz_2pn_2016.11.1.phhs hands: 3000
+  keys: ['_results', 'actions', 'ante_trimming_status', 'antes', 'blinds_or_straddles', 'hand', 'min_bet', 'players', 'starting_stacks', 'variant']
+  blinds [50, 100] stacks [20000, 20000] players ['hitcz_2pn_2016', 'act1_2pn_2016']
+  actions[:8]: ['d dh p1 3c9c', 'd dh p2 8sTd', 'p2 cbr 223', 'p1 f']
+2016 nyx_2pn_tbr_2016.rembrant5_2pn_2016.3.0.phhs hands: 3000
+  keys: ['_results', 'actions', 'ante_trimming_status', 'antes', 'blinds_or_straddles', 'hand', 'min_bet', 'players', 'starting_stacks', 'variant']
+  blinds [50, 100] stacks [20000, 20000] players ['nyx_2pn_tbr_2016', 'rembrant5_2pn_2016']
+  actions[:8]: ['d dh p1 6hKd', 'd dh p2 Qs7s', 'p2 cc', 'p1 cc', 'd db Jc9s4s', 'p1 cc', 'p2 cbr 100', 'p1 f']
+2017 PokerBot5.Slumbot.10.0.phhs hands: 3000
+  keys: ['_results', 'actions', 'ante_trimming_status', 'antes', 'blinds_or_straddles', 'hand', 'min_bet', 'players', 'starting_stacks', 'variant']
+  blinds [50, 100] stacks [20000, 20000] players ['PokerBot5_2pn_2017', 'Slumbot_2pn_2017']
+  actions[:8]: ['d dh p1 5s9s', 'd dh p2 4sQh', 'p2 cbr 200', 'p1 cc', 'd db AsJdTd', 'p1 cbr 266', 'p2 cc', 'd db Ad']
+2017 ASHE.Intermission.79.0.phhs hands: 3000
+  keys: ['_results', 'actions', 'ante_trimming_status', 'antes', 'blinds_or_straddles', 'hand', 'min_bet', 'players', 'starting_stacks', 'variant']
+  blinds [50, 100] stacks [20000, 20000] players ['ASHE_2pn_2017', 'Intermission_2pn_2017']
+  actions[:8]: ['d dh p1 3sAs', 'd dh p2 Ah2s', 'p2 cbr 273', 'p1 cc', 'd db 5s8dTd', 'p1 cbr 273', 'p2 f']

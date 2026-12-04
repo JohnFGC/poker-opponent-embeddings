@@ -1,0 +1,13 @@
+train  teams=28  bots=57  seqs=498  decisions=1591416
+val    teams=3   bots=11  seqs=108  decisions=331925
+test   teams=8   bots=17  seqs=154  decisions=485472
+train fit: bots=57 seqs=422 | train-dev: bots=57 seqs=76
+sizes: [4, 8, 15, 29, 57] | 2016 train bots: 5
+class-frequency NLL on EV (train fit): 1.4434 | milestone: 1.4055 (differs: different training set)
+sample(128): 1.4 ms
+state  ok: params=1287  2.6 ms/step (incl. sampling)  20-step val=1.727 best_step=20
+stats  ok: params=2183  2.9 ms/step (incl. sampling)  20-step val=1.711 best_step=20
+gru    ok: params=21703  19.1 ms/step (incl. sampling)  20-step val=1.485 best_step=20
+lstm   ok: params=27143  11.3 ms/step (incl. sampling)  20-step val=1.561 best_step=20
+tf     ok: params=40135  54.6 ms/step (incl. sampling)  20-step val=1.393 best_step=20
+52 tasks, estimated 66 min of compute -> about 33 min wall time with 2 workers

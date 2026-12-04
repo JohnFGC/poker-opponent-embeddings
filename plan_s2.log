@@ -1,0 +1,27 @@
+design (hidden, layers): [(8, 2), (16, 1), (24, 1), (20, 3), (32, 2), (124, 1), (76, 2), (56, 3)]
+training bots: 57, sequences: 422, train-dev sequences: 76
+gru_h008_l2    params=   2927    13.5 ms/step  est   1.2 min
+lstm_h008_l2   params=   3303    11.9 ms/step  est   1.0 min
+tf_h008_l2     params=   3159    68.4 ms/step  est   5.9 min
+gru_h016_l1    params=   4087    12.2 ms/step  est   1.1 min
+lstm_h016_l1   params=   4679     7.8 ms/step  est   0.7 min
+tf_h016_l1     params=   4855    34.1 ms/step  est   3.0 min
+gru_h024_l1    params=   6063    12.5 ms/step  est   1.1 min
+lstm_h024_l1   params=   7143     9.5 ms/step  est   0.8 min
+tf_h024_l1     params=   8175    35.6 ms/step  est   3.1 min
+gru_h020_l3    params=  10067    49.8 ms/step  est   4.3 min
+lstm_h020_l3   params=  12567    21.1 ms/step  est   1.8 min
+tf_h020_l3     params=  13227   106.2 ms/step  est   9.2 min
+gru_h032_l2    params=  14759    21.2 ms/step  est   1.8 min
+lstm_h032_l2   params=  18567    14.1 ms/step  est   1.2 min
+tf_h032_l2     params=  21063    77.3 ms/step  est   6.7 min
+gru_h124_l1    params=  63163    30.6 ms/step  est   2.7 min
+lstm_h124_l1   params=  81143    19.9 ms/step  est   1.7 min
+tf_h124_l1     params= 136075    74.6 ms/step  est   6.5 min
+gru_h076_l2    params=  63379    33.1 ms/step  est   2.9 min
+lstm_h076_l2   params=  82455    47.7 ms/step  est   4.1 min
+tf_h076_l2     params= 101759   175.5 ms/step  est  15.2 min
+gru_h056_l3    params=  56111   149.9 ms/step  est  13.0 min
+lstm_h056_l3   params=  73191    52.0 ms/step  est   4.5 min
+tf_h056_l3     params=  83103   191.1 ms/step  est  16.6 min
+24 runs, estimated 110 min of compute -> about 55 min wall time with 2 workers

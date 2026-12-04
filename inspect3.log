@@ -1,0 +1,24 @@
+2009 nolimitHU.HyperboreanNL-Eqm.BluffBot4.match25rev.phhs hands: 3000
+  keys: ['_results', 'actions', 'ante_trimming_status', 'antes', 'blinds_or_straddles', 'hand', 'min_bet', 'players', 'starting_stacks', 'variant']
+  blinds [1, 2] stacks [400, 400] players ['BluffBot4', 'HyperboreanNL-Eqm']
+  actions[:8]: ['d dh p1 4s8d', 'd dh p2 ThAs', 'p2 cbr 6', 'p1 f']
+2009 nolimitHU.Tartanian3.Tartanian3RM.match34fwd.phhs hands: 3000
+  keys: ['_results', 'actions', 'ante_trimming_status', 'antes', 'blinds_or_straddles', 'hand', 'min_bet', 'players', 'starting_stacks', 'variant']
+  blinds [1, 2] stacks [400, 400] players ['Tartanian3', 'Tartanian3RM']
+  actions[:8]: ['d dh p1 7h2s', 'd dh p2 5cJs', 'p2 cc', 'p1 cc', 'd db Qc6h4h', 'p1 cc', 'p2 cbr 2', 'p1 f']
+2011 2011-2p-nolimit.Lucky7.POMPEIA.run-73.perm-1.phhs hands: 3000
+  keys: ['_results', 'actions', 'ante_trimming_status', 'antes', 'blinds_or_straddles', 'hand', 'min_bet', 'players', 'starting_stacks', 'variant']
+  blinds [50, 100] stacks [20000, 20000] players ['POMPEIA', 'Lucky7']
+  actions[:8]: ['d dh p1 3h3s', 'd dh p2 5d3d', 'p2 cc', 'p1 cc', 'd db 8h7sTh', 'p1 cc', 'p2 cc', 'd db Ac']
+2011 2011-2p-nolimit.Hyperborean-2011-2p-nolimit-iro.SartreNL.run-20.perm-0.phhs hands: 3000
+  keys: ['_results', 'actions', 'ante_trimming_status', 'antes', 'blinds_or_straddles', 'hand', 'min_bet', 'players', 'starting_stacks', 'variant']
+  blinds [50, 100] stacks [20000, 20000] players ['Hyperborean-2011-2p-nolimit-iro', 'SartreNL']
+  actions[:8]: ['d dh p1 8sJh', 'd dh p2 5d2c', 'p2 cc', 'p1 cc', 'd db Qc6hKc', 'p1 cc', 'p2 cbr 100', 'p1 f']
+2012 2012-2p-nolimit.sartre.hyperborean.run-4.perm-0.phhs hands: 3000
+  keys: ['_results', 'actions', 'ante_trimming_status', 'antes', 'blinds_or_straddles', 'hand', 'min_bet', 'players', 'starting_stacks', 'variant']
+  blinds [50, 100] stacks [20000, 20000] players ['sartre', 'hyperborean']
+  actions[:8]: ['d dh p1 Ah5c', 'd dh p2 5s8d', 'p2 cbr 264', 'p1 cc', 'd db 5hKcKs', 'p1 cc', 'p2 cbr 308', 'p1 cc']
+2012 2012-2p-nolimit.azure_sky.little_rock.run-7.perm-0.phhs hands: 3000
+  keys: ['_results', 'actions', 'ante_trimming_status', 'antes', 'blinds_or_straddles', 'hand', 'min_bet', 'players', 'starting_stacks', 'variant']
+  blinds [50, 100] stacks [20000, 20000] players ['azure_sky', 'little_rock']
+  actions[:8]: ['d dh p1 3c4s', 'd dh p2 4d2c', 'p2 cc', 'p1 cbr 200', 'p2 cc', 'd db Qc9s5s', 'p1 cbr 200', 'p2 f']

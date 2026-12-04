@@ -1,0 +1,49 @@
+57 training bots, 21 runs (SMOKE: 20 steps)
+[  0.0 min] state_t99_s11: val=1.8159 (best step 20) tr=1.8312  0.0 min
+[  0.0 min] state_t99_s12: val=1.7206 (best step 20) tr=1.7632  0.0 min
+[  0.0 min] state_t99_s13: val=1.6942 (best step 20) tr=1.7173  0.0 min
+[  0.0 min] gru_t00_s11: val=1.7392 (best step 20) tr=1.6997  0.0 min
+[  0.1 min] gru_t00_s12: val=1.7951 (best step 20) tr=1.7649  0.0 min
+[  0.1 min] gru_t00_s13: val=1.7325 (best step 20) tr=1.7329  0.0 min
+[  0.1 min] lstm_t00_s11: val=1.7229 (best step 20) tr=1.7466  0.0 min
+[  0.1 min] lstm_t00_s12: val=1.6808 (best step 20) tr=1.6855  0.0 min
+[  0.1 min] lstm_t00_s13: val=1.8277 (best step 20) tr=1.7819  0.0 min
+[  0.1 min] tf_t04_s11: val=1.3680 (best step 20) tr=1.3823  0.0 min
+[  0.1 min] tf_t04_s12: val=1.3812 (best step 20) tr=1.3903  0.0 min
+[  0.2 min] tf_t04_s13: val=1.3853 (best step 20) tr=1.3898  0.0 min
+[  0.2 min] tf_t00_s11: val=1.5224 (best step 20) tr=1.5552  0.0 min
+[  0.2 min] tf_t00_s12: val=1.5176 (best step 20) tr=1.4975  0.0 min
+[  0.3 min] tf_t00_s13: val=1.6021 (best step 20) tr=1.5738  0.0 min
+[  0.3 min] stats_t02_s11: val=1.1767 (best step 20) tr=1.1794  0.0 min
+[  0.3 min] stats_t02_s12: val=1.1946 (best step 20) tr=1.2215  0.0 min
+[  0.3 min] stats_t02_s13: val=1.1889 (best step 20) tr=1.2170  0.0 min
+[  0.3 min] stats_t00_s11: val=1.6858 (best step 20) tr=1.7138  0.0 min
+[  0.3 min] stats_t00_s12: val=1.6922 (best step 20) tr=1.7094  0.0 min
+[  0.3 min] stats_t00_s13: val=1.8489 (best step 20) tr=1.8511  0.0 min
+
+smoke: evaluating (untrained models, results meaningless)
+class-frequency NLL: val 1.4434, test 1.5868
+
+model              chosen trial (lr, wd, drop, batch) val NLL@25        test NLL@25        ens test test acc
+state-only         t99 1.0e-03 0e+00 0.10 128  1.7436+-0.0640   1.7932+-0.0478     1.7867    0.325
+GRU                t00 1.0e-03 0e+00 0.10 128  1.7556+-0.0344   1.7382+-0.0344     1.7330    0.448
+LSTM               t00 1.0e-03 0e+00 0.10 128  1.7438+-0.0756   1.7598+-0.0372     1.7549    0.396
+Transformer        t04 2.5e-03 5e-06 0.23 64   1.3782+-0.0090   1.4774+-0.0241     1.4702    0.430
+hand-crafted stats t02 7.1e-03 2e-04 0.19 88   1.1867+-0.0091   1.3904+-0.0086     1.3829    0.507
+
+test NLL by K (mean over seeds / ensemble):
+  state-only         K=5 1.7932/1.7867  K=10 1.7932/1.7867  K=25 1.7932/1.7867  K=50 1.7932/1.7867
+  GRU                K=5 1.7416/1.7366  K=10 1.7386/1.7333  K=25 1.7382/1.7330  K=50 1.7382/1.7330
+  LSTM               K=5 1.7656/1.7609  K=10 1.7607/1.7558  K=25 1.7598/1.7549  K=50 1.7598/1.7549
+  Transformer        K=5 1.4779/1.4706  K=10 1.4775/1.4703  K=25 1.4774/1.4702  K=50 1.4773/1.4701
+  hand-crafted stats K=5 1.4089/1.4021  K=10 1.3980/1.3909  K=25 1.3904/1.3829  K=50 1.3869/1.3793
+
+per-team test NLL@25 (mean over seeds):
+                     koypetitio      liacc   pokercnn robotshark     sartre simplerule    slumbot      spewy
+  state-only             1.7443     2.0753     1.8118     1.7100     1.7387     1.7622     1.7078     1.7957
+  GRU                    1.7458     2.0183     1.7107     1.7168     1.6724     1.5341     1.7048     1.8029
+  LSTM                   1.7424     2.0680     1.7392     1.7108     1.6920     1.6207     1.7022     1.8028
+  Transformer            1.3374     3.1301     1.3523     1.2804     1.1511     0.7393     1.2559     1.5730
+  hand-crafted stats     1.1645     3.3949     1.2550     1.0177     1.0242     0.6761     0.9987     1.5924
+
+wrote final_results.json, final_test.png/.pdf

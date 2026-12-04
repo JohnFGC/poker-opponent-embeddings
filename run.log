@@ -1,0 +1,60 @@
+nohup: ignoring input
+device: cpu
+loaded cache: 83 files
+166 sequences; teams: ['act', 'hitcz', 'hugh', 'kempfer', 'nyx', 'pokercnn', 'proteus', 'rembrant', 'slumbot', 'tartanian']
+held-out teams: {'hugh', 'nyx', 'hitcz'} (paper used hitcz, hugh, nyx)
+114 train seqs, 52 val seqs
+class-frequency NLL: 1.4055
+[  0.9 min] gru_w25 seed0: val@K25=1.1311 (0.9 min)
+[  1.6 min] lstm_w25 seed0: val@K25=1.1197 (0.7 min)
+[  3.6 min] tf_w25 seed0: val@K25=1.1753 (2.0 min)
+[  5.0 min] gru_w50 seed0: val@K25=1.1369 (1.4 min)
+[  6.1 min] lstm_w50 seed0: val@K25=1.1311 (1.0 min)
+[ 10.0 min] tf_w50 seed0: val@K25=1.1465 (3.9 min)
+[ 12.3 min] gru_w100 seed0: val@K25=1.1326 (2.4 min)
+[ 13.9 min] lstm_w100 seed0: val@K25=1.1393 (1.6 min)
+[ 22.2 min] tf_w100 seed0: val@K25=1.1608 (8.3 min)
+[ 22.4 min] state seed0: val@K25=1.1950 (0.2 min)
+[ 22.6 min] stats_w25 seed0: val@K25=1.1079 (0.2 min)
+[ 22.9 min] stats_w50 seed0: val@K25=1.1032 (0.2 min)
+[ 23.2 min] stats_w100 seed0: val@K25=1.1257 (0.3 min)
+[ 24.1 min] gru_w25 seed1: val@K25=1.1377 (0.9 min)
+[ 24.8 min] lstm_w25 seed1: val@K25=1.1326 (0.7 min)
+[ 26.8 min] tf_w25 seed1: val@K25=1.1761 (2.0 min)
+[ 28.2 min] gru_w50 seed1: val@K25=1.1111 (1.4 min)
+[ 29.2 min] lstm_w50 seed1: val@K25=1.1045 (1.0 min)
+[ 32.9 min] tf_w50 seed1: val@K25=1.1411 (3.7 min)
+[ 35.2 min] gru_w100 seed1: val@K25=1.1351 (2.3 min)
+[ 36.8 min] lstm_w100 seed1: val@K25=1.1337 (1.6 min)
+[ 44.7 min] tf_w100 seed1: val@K25=1.1683 (7.9 min)
+[ 44.9 min] state seed1: val@K25=1.1831 (0.2 min)
+[ 45.2 min] stats_w25 seed1: val@K25=1.1118 (0.2 min)
+[ 45.4 min] stats_w50 seed1: val@K25=1.0996 (0.2 min)
+[ 45.7 min] stats_w100 seed1: val@K25=1.1020 (0.3 min)
+[ 46.6 min] gru_w25 seed2: val@K25=1.1280 (0.9 min)
+[ 47.3 min] lstm_w25 seed2: val@K25=1.1258 (0.7 min)
+[ 49.2 min] tf_w25 seed2: val@K25=1.1599 (2.0 min)
+[ 50.7 min] gru_w50 seed2: val@K25=1.1589 (1.4 min)
+[ 51.7 min] lstm_w50 seed2: val@K25=1.1406 (1.0 min)
+[ 55.3 min] tf_w50 seed2: val@K25=1.1523 (3.6 min)
+[ 57.6 min] gru_w100 seed2: val@K25=1.1260 (2.3 min)
+[ 59.2 min] lstm_w100 seed2: val@K25=1.1362 (1.6 min)
+[ 67.2 min] tf_w100 seed2: val@K25=1.1394 (8.0 min)
+[ 67.4 min] state seed2: val@K25=1.1982 (0.2 min)
+[ 67.6 min] stats_w25 seed2: val@K25=1.1264 (0.2 min)
+[ 67.9 min] stats_w50 seed2: val@K25=1.1288 (0.2 min)
+[ 68.1 min] stats_w100 seed2: val@K25=1.1001 (0.3 min)
+class-frequency reference: 1.4055
+gru_w100     runs=3  val@K25 mean=1.1313  std=0.0047
+gru_w25      runs=3  val@K25 mean=1.1323  std=0.0050
+gru_w50      runs=3  val@K25 mean=1.1357  std=0.0239
+lstm_w100    runs=3  val@K25 mean=1.1364  std=0.0028
+lstm_w25     runs=3  val@K25 mean=1.1260  std=0.0065
+lstm_w50     runs=3  val@K25 mean=1.1254  std=0.0187
+state        runs=3  val@K25 mean=1.1921  std=0.0080
+stats_w100   runs=3  val@K25 mean=1.1093  std=0.0143
+stats_w25    runs=3  val@K25 mean=1.1154  std=0.0097
+stats_w50    runs=3  val@K25 mean=1.1105  std=0.0159
+tf_w100      runs=3  val@K25 mean=1.1561  std=0.0150
+tf_w25       runs=3  val@K25 mean=1.1704  std=0.0092
+tf_w50       runs=3  val@K25 mean=1.1466  std=0.0056

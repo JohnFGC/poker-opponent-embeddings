@@ -1,0 +1,30 @@
+57 training bots, 422 sequences, 24 runs
+[  1.4 min] gru_h004_l1_s0: params=1843 val=0.9561 (best step 3800) tr=0.8841  1.4 min
+[  2.7 min] gru_h008_l1_s0: params=2495 val=0.9235 (best step 3800) tr=0.8760  1.2 min
+[  3.3 min] lstm_h008_l1_s0: params=2727 val=0.9269 (best step 2000) tr=0.9074  0.7 min
+[  5.9 min] tf_h008_l1_s0: params=2559 val=0.9325 (best step 3800) tr=0.8606  2.5 min
+[  7.1 min] gru_h004_l1_s1: params=1843 val=0.9729 (best step 3600) tr=0.8907  1.2 min
+[  7.7 min] lstm_h004_l1_s1: params=1943 val=0.9729 (best step 3200) tr=0.9012  0.7 min
+[ 10.5 min] tf_h004_l1_s1: params=1795 val=0.9685 (best step 3400) tr=0.8847  2.7 min
+[ 13.0 min] tf_h008_l1_s1: params=2559 val=0.9461 (best step 1000) tr=0.8988  2.5 min
+[ 14.3 min] gru_h016_l1_s1: params=4087 val=0.9127 (best step 3000) tr=0.8710  1.4 min
+[ 15.0 min] lstm_h016_l1_s1: params=4679 val=0.9495 (best step 3600) tr=0.8642  0.7 min
+[ 17.8 min] tf_h016_l1_s1: params=4855 val=0.9273 (best step 800) tr=0.8983  2.8 min
+[ 19.9 min] tf_h024_l1_s1: params=8175 val=0.9397 (best step 800) tr=0.8955  2.1 min
+arch   hid seeds val mean   val sd
+gru      4     2   0.9645   0.0119
+gru      8     2   0.9134   0.0142
+gru     12     2   0.9086   0.0141
+gru     16     1   0.9127      nan
+gru     24     1   0.9118      nan
+lstm     4     2   0.9899   0.0240
+lstm     8     2   0.9528   0.0367
+lstm    12     2   0.9531   0.0166
+lstm    16     1   0.9495      nan
+lstm    24     1   0.9527      nan
+tf       4     2   1.0030   0.0488
+tf       8     2   0.9393   0.0096
+tf      12     2   0.9274   0.0008
+tf      16     1   0.9273      nan
+tf      24     1   0.9397      nan
+24 runs (hidden 16/24 seed 0 live in s2_runs/)
