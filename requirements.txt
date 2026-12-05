@@ -1,0 +1,6 @@
+# Tested with Python 3.10 on an AWS SageMaker notebook instance (ml.t3.medium: 2 vCPU, 4 GB RAM, CPU only).
+numpy
+torch          # CPU build is enough
+matplotlib     # figures in the analyze_*.py scripts
+remotezip      # reads single files from the 20 GB Zenodo archive without downloading it
+tomli          # only needed for Python < 3.11 (PHH files are TOML)
